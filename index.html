@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محول الأسماء الفوري والذكي</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>محول الأسماء الفوري (عربي ➡️ إنجليزي)</h1>
+        <p class="subtitle">حول اسمك بالكامل فوراً. مدعوم بذاكرة تعلم ذاتي وقاموس ضخم.</p>
+        
+        <div class="input-group">
+            <input type="text" id="firstNameInput" class="name-input" placeholder="الاسم الأول (مثال: أحمد)" dir="rtl">
+            <input type="text" id="lastNameInput" class="name-input" placeholder="اسم العائلة (مثال: الخالدي)" dir="rtl">
+        </div>
+
+        <div id="validationMessage" class="validation-error"></div>
+
+        <div class="option-toggle">
+            <label for="spellingOption">خيار التهجئة المعتمدة (للأسماء غير الشائعة):</label>
+            <select id="spellingOption">
+                <option value="A">النمط الشائع (Mona, Fatima)</option>
+                <option value="E">النمط الأوروبي (Muna, Fatimah)</option>
+            </select>
+        </div>
+
+        <button id="convertButton">تحويل الاسم ✨</button>
+        
+        <div class="result-box">
+            <label for="englishNameOutput">الاسم بالإنجليزية (التهجئة المعتمدة):</label>
+            <div class="output-wrapper">
+                <p id="englishNameOutput">...</p>
+                <button id="copyButton" title="نسخ الاسم">📋 نسخ</button>
+            </div>
+        </div>
+        
+        <div class="history-section">
+            <div class="history-header">
+                <h3>سجل التحويلات الأخيرة (ذاكرة محلية)</h3>
+                <button id="clearHistoryBtn">مسح السجل والذاكرة</button>
+            </div>
+            <ul id="historyList">
+                </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
